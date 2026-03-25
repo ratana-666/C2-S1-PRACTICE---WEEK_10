@@ -1,13 +1,13 @@
 import React from 'react'
 
-function GameOver({isHeroWin}) {
+function GameOver({isHeroWin , restartGame}) {
   const text = () => {
     if(isHeroWin > 0){
       return "Hero Have won!"
     }else if(isHeroWin < 0){
       return "Monster Have won!"
     }else{
-      return "the match draw!"
+      return "the match draw!"      
     }
     }
 
@@ -16,7 +16,7 @@ function GameOver({isHeroWin}) {
       <section className='container'>
         <h2>Game Over!</h2>
         <h3>{text()}</h3>
-        <button>Start new game</button>
+        <button onClick={restartGame}>Start new game</button>
       </section>
     </div>
   )
